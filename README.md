@@ -8,7 +8,7 @@ We expect participants to have the following installed on their system:
 - Python 3.11
 - pip (the Python package manager)
 
-If you do not already have Python 3.11 and pip available, please got to: setup_from_scratch.md
+If you do not already have Python 3.11 and pip available, please got to: [Setup from scratch guide](./setup_from_scratch.md)
 
 For this hands-on session, please install QTeaLeaves via `pip` with a fixed version via the following command:
 
