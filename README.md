@@ -1,11 +1,18 @@
-# QCSC Trento Hands-On 2025
+# QCSC Trento QTeaLeaves Hands-On 2025
 
-## Getting started: setting up an environment and install qtealeaves
+Welcome to the QTeaLeaves hands-on session!
+This repository contains a set of Jupyter notebooks designed to introduce the core features of the QTeaLeaves framework for simulating quantum many-body systems.
 
-- install pip, conda and python 3.11
-- pip install qtealeaves with fixed version
+We expect participants to have the following installed on their system:
+
+- Python 3.11
+- pip (the Python package manager)
+
+If you do not already have Python 3.11 and pip available, please refer to:
+
+For this hands-on session, please install QTeaLeaves via `pip` with the fixed version:
 
 ```
-git clone https://baltig.infn.it/qpd/qcsc-trento-hands-on-2025.git
+pip install qtealeaves==1.7.20
 ```
 
