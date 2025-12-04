@@ -1,6 +1,6 @@
 # QCSC Trento QuantumTEA Hands-On 2025
 
-Welcome to the QTeaLeaves hands-on session!
+Welcome to the hands-on session!
 This repository contains a set of Jupyter notebooks designed to introduce the core features of QuantumTEA for simulating quantum many-body systems with tensor networks.
 
 We expect participants to have the following installed on their system:
