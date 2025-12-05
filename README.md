@@ -12,7 +12,12 @@ If you do not already have Python 3.11 and pip available, please got to: [Setup 
 
 For this hands-on session, please install QTeaLeaves via `pip` with a fixed version via the following command:
 
-```
+```bash
 pip install qtealeaves==1.7.20
 ```
 
+If you wish to run quantum circuit simulations, install QMatchaTea and QRedTea as well:
+
+```bash
+pip install qmatchatea==1.5.5 qredtea==0.3.13
+```
