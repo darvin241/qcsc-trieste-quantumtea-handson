@@ -19,5 +19,5 @@ pip install qtealeaves==1.7.20
 If you wish to run quantum circuit simulations, install QMatchaTea and QRedTea as well:
 
 ```bash
-pip install qmatchatea==1.5.5 qredtea==0.3.13
+pip install git+https://baltig.infn.it/quantum_matcha_tea/py_api_quantum_matcha_tea.git
 ```
