@@ -1,0 +1,6 @@
+notebooks:
+  image: python:3.11-slim
+  script:
+    - pip install --quiet nbstripout==0.9.2 "black[jupyter]==26.10.1"
+    - nbstripout --verify --keep-id *.ipynb
+    - black --check --diff .
