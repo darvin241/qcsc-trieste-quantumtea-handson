@@ -16,7 +16,7 @@ For this hands-on session, please install QTeaLeaves via `pip` with the followin
 pip install qtealeaves
 ```
 
-If you wish to run quantum circuit simulations, install QMatchaTea and QRedTea as well:
+If you wish to run quantum circuit simulations, install QMatchaTea as well:
 
 ```bash
 pip install qmatchatea
