@@ -25,3 +25,17 @@ pip install qmatchatea==1.7.2
 ```bash
 pip install qredtea==0.5.6
 ```
+
+To open and run the notebooks, you also need Jupyter:
+
+```bash
+pip install notebook
+```
+
+Then start Jupyter from inside this repository's folder:
+
+```bash
+jupyter notebook
+```
+
+This opens Jupyter in your browser, where you can click on any of the notebooks to open it.
