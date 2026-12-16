@@ -26,6 +26,12 @@ pip install qmatchatea==1.7.2
 pip install qredtea==0.5.6
 ```
 
+If you wish to train tensor network machine learning models, install QChaiTea as well:
+
+```bash
+pip install qchaitea==0.1.2
+```
+
 To open and run the notebooks, you also need Jupyter:
 
 ```bash
